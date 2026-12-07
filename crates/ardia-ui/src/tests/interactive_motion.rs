@@ -638,7 +638,7 @@ fn dock_slide_rechecks_the_hold_when_the_shown_tab_changes_or_the_slide_turns_ba
     let mut held_through = vec![width(cx), step(cx)];
     browser
         .host
-        .set_resize_ack_latency(slow.clone(), Some(Duration::from_millis(20)));
+        .set_resize_ack_latency(slow, Some(Duration::from_millis(20)));
     for _ in 0..4 {
         held_through.push(step(cx));
     }
